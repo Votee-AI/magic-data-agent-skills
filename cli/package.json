@@ -1,0 +1,59 @@
+{
+  "name": "@votee-ai/magic-data-agent-skills",
+  "version": "0.1.0",
+  "description": "12 data science skills that turn any AI coding assistant into a data agent",
+  "license": "Apache-2.0",
+  "author": "Votee AI <tech@votee.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Votee-AI/magic-data-agent-skills.git",
+    "directory": "cli"
+  },
+  "type": "module",
+  "bin": {
+    "magic-data-agent-skills": "./bin/magic-data-agent-skills.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "skills",
+    "commands"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "bash scripts/prepare-publish.sh && npm run build",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "commander": "^14.0.0",
+    "@inquirer/prompts": "^7.5.0",
+    "ora": "^8.2.0",
+    "fast-glob": "^3.3.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "ai-agent",
+    "data-science",
+    "skills",
+    "claude",
+    "cursor",
+    "windsurf",
+    "codex",
+    "gemini",
+    "data-processing",
+    "data-cleaning",
+    "data-profiling"
+  ]
+}

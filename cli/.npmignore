@@ -1,0 +1,11 @@
+src/
+test/
+tsconfig.json
+scripts/
+*.test.ts
+.gitignore
+vitest.config.ts
+**/evals/
+**/test-workspace/
+**/.cache/
+**/.omc/
