@@ -1,0 +1,61 @@
+.env
+
+workspace/*
+!workspace/.claude/
+workspace/.claude/*
+!workspace/.claude/commands/
+
+.venv/
+
+*.pyc
+*.sqlite
+.pytest_cache/
+
+.DS_Store
+
+ref/*
+
+# Oh-My-Claudecode tool session state (auto-managed, not project artifacts)
+.omc/state/
+.omc/sessions/
+.omc/prd.json
+.omc/progress.txt
+.omc/project-memory.json
+skills/.omc/
+
+# DataDesigner preview/generation artifacts
+artifacts/
+
+# Local Claude Code settings (machine-specific)
+.claude/settings.local.json
+.claude/skills/artifacts/
+tests/e2e/deep-eval/datasets/
+tests/e2e/deep-eval/results/
+tests/e2e/deep-eval/checkpoints/
+tests/e2e/deep-eval/metrics/
+tests/e2e/deep-eval/synthesis/
+tests/e2e/evals/last_run_results.json
+
+# Third-party / licensed data — entire directories excluded
+tests/e2e/realdata/
+tests/kaggle-nemotron-challenge/
+
+# Eval generated artifacts (run locally, not committed)
+skills/*/evals/test-workspace/
+
+# Internal assessment reports
+tests/SKILLS_ASSESSMENT_REPORT_*.md
+tests/TEST_RUN_DISCOVERIES_*.md
+OSS_READINESS_REPORT_*.md
+
+# Internal tool artifacts (untracked from repo)
+.magic/
+.agents/
+.omc/
+openspec/
+reports/
+workspace/
+docs/*
+!docs/images/
+report.csv
+.claude/

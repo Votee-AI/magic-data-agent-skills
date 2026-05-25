@@ -1,0 +1,41 @@
+{
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Setup & Orchestration",
+      "description": "Initialize workspaces and orchestrate multi-skill pipelines",
+      "skills": [
+        "magic-workspace-init",
+        "magic-data-lifecycle"
+      ]
+    },
+    {
+      "title": "Data Ingestion & Quality",
+      "description": "Load data from files, databases, and APIs — then profile and validate",
+      "skills": [
+        "magic-data-loading",
+        "magic-data-profiling",
+        "magic-data-validation"
+      ]
+    },
+    {
+      "title": "Data Processing",
+      "description": "Clean, transform, and reshape data for downstream analysis",
+      "skills": [
+        "magic-data-cleaning",
+        "magic-data-transformation",
+        "magic-data-exploration"
+      ]
+    },
+    {
+      "title": "Analysis & Output",
+      "description": "Statistical analysis, visualization, LLM synthesis, and report generation",
+      "skills": [
+        "magic-statistical-analysis",
+        "magic-data-visualization",
+        "magic-data-synthesis",
+        "magic-report-generation"
+      ]
+    }
+  ]
+}

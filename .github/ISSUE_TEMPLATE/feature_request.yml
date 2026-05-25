@@ -1,0 +1,47 @@
+name: Feature Request
+description: Suggest an improvement or new capability
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      description: Which MAGIC skill does this relate to?
+      options:
+        - magic-data-loading
+        - magic-data-profiling
+        - magic-data-cleaning
+        - magic-data-transformation
+        - magic-data-exploration
+        - magic-data-synthesis
+        - magic-data-validation
+        - magic-data-visualization
+        - magic-statistical-analysis
+        - magic-report-generation
+        - magic-data-lifecycle
+        - magic-workspace-init
+        - New Skill
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: A clear and concise description of the feature or improvement.
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use Case
+      description: Describe the problem or workflow this would enable or improve.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Any alternative approaches or workarounds you have considered.
+    validations:
+      required: false

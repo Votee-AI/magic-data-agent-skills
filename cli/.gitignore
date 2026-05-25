@@ -1,0 +1,6 @@
+node_modules/
+dist/
+
+# Bundled for npm publish (copied by prepare-publish.sh)
+/skills/
+/commands/

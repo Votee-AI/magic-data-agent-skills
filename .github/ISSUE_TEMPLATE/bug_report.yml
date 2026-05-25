@@ -1,0 +1,86 @@
+name: Bug Report
+description: Report a bug in a MAGIC skill or script
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      description: Which MAGIC skill is affected?
+      options:
+        - magic-data-loading
+        - magic-data-profiling
+        - magic-data-cleaning
+        - magic-data-transformation
+        - magic-data-exploration
+        - magic-data-synthesis
+        - magic-data-validation
+        - magic-data-visualization
+        - magic-statistical-analysis
+        - magic-report-generation
+        - magic-data-lifecycle
+        - magic-workspace-init
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Agent
+      description: Which AI agent are you using?
+      options:
+        - Claude Code
+        - Cursor
+        - Windsurf
+        - Gemini CLI
+        - Codex
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: A clear and concise description of the bug.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Steps to reproduce the behavior.
+      placeholder: |
+        1. Load dataset with '...'
+        2. Run skill '...'
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen?
+    validations:
+      required: false
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+      description: What actually happened? Include error messages or tracebacks.
+    validations:
+      required: false
+  - type: input
+    id: python-version
+    attributes:
+      label: Python Version
+      description: Output of `python --version`
+      placeholder: "e.g. Python 3.12.3"
+    validations:
+      required: false
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Any other context, screenshots, or log output.
+    validations:
+      required: false
