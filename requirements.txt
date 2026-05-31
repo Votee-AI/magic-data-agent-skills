@@ -29,7 +29,7 @@ tabulate>=0.9        # magic-report-generation (table formatting)
 data-designer        # magic-data-synthesis (LLM-based generation via DataDesigner)
 tiktoken>=0.7        # magic-data-synthesis (token counting for cost estimation)
 rapidfuzz>=3.0,<4.0  # magic-data-cleaning/validation (fuzzy column name suggestions)
-psutil>=5.9          # deep eval runner (memory monitoring)
+psutil>=7.2.2          # deep eval runner (memory monitoring)
 
 # ── Database integration ──────────────────────────────────────────
 sqlalchemy>=2.0      # database connectivity (PostgreSQL, MySQL, SQLite)
