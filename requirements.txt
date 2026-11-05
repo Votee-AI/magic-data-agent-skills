@@ -17,7 +17,7 @@ seaborn>=0.12
 chardet>=5.0         # magic-data-loading (encoding detection)
 openpyxl>=3.1        # magic-data-loading (Excel file support)
 pyarrow>=14.0        # magic-data-loading (Parquet file support)
-pyyaml>=6.0          # config parsing
+pyyaml>=6.0.3          # config parsing
 
 # ── Recommended (specific skills) ─────────────────────────────────
 plotly>=5.0          # magic-data-visualization (interactive charts)
